@@ -1,21 +1,21 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2026-11-27 15:31 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2026-11-29 14:44 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 49 | 222.0 | 14.8% | +20.2% |
-| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 49 | 225.2 | 15.1% | +18.4% |
-| 🥉 | SolarNet-Ponderada | profe (reto 3) | 49 | 230.2 | 15.4% | +17.0% |
-| 4 | SolarNet-Nubes | profe (reto 2) | 49 | 230.5 | 15.4% | +18.1% |
-| 5 | SolarNet-GRU | profe | 49 | 233.7 | 15.6% | +14.9% |
-| 6 | SolarNet-CNN | profe (reto 4) | 49 | 233.9 | 15.6% | +11.0% |
-| 7 | SolarNet-Transformer | profe (reto 4) | 49 | 237.2 | 15.9% | +14.6% |
-| 8 | Persistencia × radiación | profe | 49 | 256.4 | 17.1% | +18.1% |
-| 9 | Persistencia 3 días | profe (reto 1) | 49 | 297.3 | 19.9% | +8.9% |
-| 10 | Persistencia | profe | 49 | 364.2 | 24.3% | — |
+| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 51 | 220.0 | 14.7% | +19.2% |
+| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 51 | 223.4 | 14.9% | +17.3% |
+| 🥉 | SolarNet-Nubes | profe (reto 2) | 51 | 228.2 | 15.2% | +17.1% |
+| 4 | SolarNet-Ponderada | profe (reto 3) | 51 | 228.7 | 15.3% | +15.5% |
+| 5 | SolarNet-GRU | profe | 51 | 229.0 | 15.3% | +15.4% |
+| 6 | SolarNet-CNN | profe (reto 4) | 51 | 231.9 | 15.5% | +10.0% |
+| 7 | SolarNet-Transformer | profe (reto 4) | 51 | 235.3 | 15.7% | +13.3% |
+| 8 | Persistencia × radiación | profe | 51 | 253.0 | 16.9% | +17.2% |
+| 9 | Persistencia 3 días | profe (reto 1) | 51 | 291.5 | 19.5% | +8.9% |
+| 10 | Persistencia | profe | 51 | 356.3 | 23.8% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
