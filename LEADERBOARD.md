@@ -1,21 +1,21 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2026-12-13 21:59 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2026-12-15 04:12 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 59 | 207.4 | 13.8% | +14.7% |
-| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 59 | 210.2 | 14.0% | +14.3% |
-| 🥉 | SolarNet-Ponderada | profe (reto 3) | 59 | 214.2 | 14.2% | +13.2% |
-| 4 | SolarNet-Nubes | profe (reto 2) | 59 | 214.8 | 14.3% | +14.3% |
-| 5 | SolarNet-CNN | profe (reto 4) | 59 | 218.7 | 14.5% | +6.8% |
-| 6 | SolarNet-GRU | profe | 59 | 219.2 | 14.6% | +9.4% |
-| 7 | SolarNet-Transformer | profe (reto 4) | 59 | 221.5 | 14.7% | +9.0% |
-| 8 | Persistencia × radiación | profe | 59 | 234.3 | 15.5% | +15.1% |
-| 9 | Persistencia 3 días | profe (reto 1) | 59 | 269.7 | 17.9% | +6.4% |
-| 10 | Persistencia | profe | 59 | 325.2 | 21.6% | — |
+| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 61 | 203.6 | 13.5% | +14.1% |
+| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 61 | 206.7 | 13.7% | +13.4% |
+| 🥉 | SolarNet-Nubes | profe (reto 2) | 61 | 210.2 | 13.9% | +14.2% |
+| 4 | SolarNet-Ponderada | profe (reto 3) | 61 | 210.8 | 14.0% | +12.1% |
+| 5 | SolarNet-CNN | profe (reto 4) | 61 | 215.1 | 14.3% | +6.0% |
+| 6 | SolarNet-GRU | profe | 61 | 215.5 | 14.3% | +8.6% |
+| 7 | SolarNet-Transformer | profe (reto 4) | 61 | 217.3 | 14.4% | +8.4% |
+| 8 | Persistencia × radiación | profe | 61 | 229.6 | 15.2% | +14.6% |
+| 9 | Persistencia 3 días | profe (reto 1) | 61 | 264.1 | 17.5% | +6.0% |
+| 10 | Persistencia | profe | 61 | 317.5 | 21.0% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
