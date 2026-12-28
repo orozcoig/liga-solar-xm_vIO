@@ -1,21 +1,21 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2026-12-27 12:45 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2026-12-28 16:51 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 72 | 193.2 | 12.5% | +18.4% |
-| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 72 | 196.6 | 12.7% | +17.4% |
-| 🥉 | SolarNet-Nubes | profe (reto 2) | 72 | 199.0 | 12.9% | +18.4% |
-| 4 | SolarNet-Ponderada | profe (reto 3) | 72 | 200.9 | 13.0% | +15.8% |
-| 5 | SolarNet-CNN | profe (reto 4) | 72 | 204.9 | 13.2% | +10.8% |
-| 6 | SolarNet-GRU | profe | 72 | 205.6 | 13.3% | +12.5% |
-| 7 | SolarNet-Transformer | profe (reto 4) | 72 | 209.7 | 13.6% | +11.2% |
-| 8 | Persistencia × radiación | profe | 72 | 218.7 | 14.1% | +17.0% |
-| 9 | Persistencia 3 días | profe (reto 1) | 72 | 259.8 | 16.8% | +5.6% |
-| 10 | Persistencia | profe | 72 | 305.7 | 19.8% | — |
+| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 74 | 191.6 | 12.3% | +17.3% |
+| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 74 | 194.8 | 12.5% | +16.5% |
+| 🥉 | SolarNet-Nubes | profe (reto 2) | 74 | 197.0 | 12.7% | +17.6% |
+| 4 | SolarNet-Ponderada | profe (reto 3) | 74 | 199.3 | 12.8% | +14.6% |
+| 5 | SolarNet-CNN | profe (reto 4) | 74 | 203.2 | 13.1% | +9.8% |
+| 6 | SolarNet-GRU | profe | 74 | 203.4 | 13.1% | +11.8% |
+| 7 | SolarNet-Transformer | profe (reto 4) | 74 | 207.7 | 13.4% | +10.3% |
+| 8 | Persistencia × radiación | profe | 74 | 215.5 | 13.9% | +16.8% |
+| 9 | Persistencia 3 días | profe (reto 1) | 74 | 256.2 | 16.5% | +5.2% |
+| 10 | Persistencia | profe | 74 | 300.5 | 19.4% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
